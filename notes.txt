@@ -1,0 +1,33 @@
+This is for the MFG gamblers gamejam :D
+
+Fast-paces minigames
+
+story:
+You owe money to the banker and to rimdle the rat. The only way to get money in time is by the sketchy
+slot machine at the casino, so you play. But it gets harder overtime. If the player doesn't get the
+money in time, the banker and rimdle take em "out back"
+
+Idea:
+You spin the slot machine and get a game, the dificulty, and a modifier for the game.
+Only have so long to win the money
+The amount bet may be set or player may choose (depending on time)
+The player gains or loses money depending on the game results
+Each minigame has a timer.
+Games may add more things to themselves as the dificulty rises
+
+Game ideas:
+1. Move left and right to catch money, but avoid bombs which are worth -2 money
+2. control a fishing rod with your mouse. First fish caught it reeled in. Smaller and golden fish are worth more
+3. top down where you control a guy with a shovel and you find holes to get random items. some are worth more than others
+4. click away the irs agents asking for money. Higher dificulties add things you dont click
+5. spam a letter to raise the money count beyond a bar. The letter changes every while
+6. find where the money is stashed beneath the cups when they keep changing
+
+Modifiers:
+Double time (half the normal time)
+Half time (double the normal time)
+bouncing sqaure (a square bounces around the screen like dvd blocking view, the more the dificulty the bigger the square or the faster it gets)
+reversed input/reversed mouse movements (self explanetory)
+changing colors (to distract. Can't get the point where it looks like someone is tripping balls or epilepsy problem tho)
+blinking (squares come down to act like blinking) (maybe not since it can't be overcome by skill)
+effects like fireworks or sparkles or confetti (also to distract)
