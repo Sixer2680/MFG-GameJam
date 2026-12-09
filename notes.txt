@@ -31,3 +31,8 @@ reversed input/reversed mouse movements (self explanetory)
 changing colors (to distract. Can't get the point where it looks like someone is tripping balls or epilepsy problem tho)
 blinking (squares come down to act like blinking) (maybe not since it can't be overcome by skill)
 effects like fireworks or sparkles or confetti (also to distract)
+
+Update: 12/8
+Finished slot machine. Need to work on games. Gonna have to do like 2 a day :sob:
+Added variables like game, dif, and mod to keep track of whats happening.
+Also added gamestate, but does nothing at this time.
